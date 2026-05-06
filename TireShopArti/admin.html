@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paneli i Administratorit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="checkAdmin()">
+    <h2>Paneli i Administratorit</h2>
+    <button onclick="logout()">Dil</button>
+    
+    <h3>Shto një produkt të ri</h3>
+    <input type="text" id="productName" placeholder="Emri i produktit">
+    <input type="number" id="productPrice" placeholder="Çmimi">
+    <button onclick="addProduct()">Shto Produktin</button>
+
+    <h3>Lista e Produkteve</h3>
+    <div id="adminProducts"></div>
+
+    <script src="js/admin.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
